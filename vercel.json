@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "commands.json", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "/commands.json" }
+  ]
+}
