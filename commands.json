@@ -1,0 +1,7 @@
+{
+  "commands": {
+    "/hello": "Bonjour, comment vas-tu ?",
+    ":hello": "Bonjour, comment vas-tu ?",
+    "/bye": "À bientôt ! 😊"
+  }
+}
